@@ -10,11 +10,13 @@ Este repositorio foi criado com o objetivo de compartilhar o processo de aprendi
 
 1. Pergunta:
 "De que maneira o Linux e o Git revolucionaram o desenvolvimento de software no mundo?"
+
    Resposta:
 <img width="1863" height="917" alt="image" src="https://github.com/user-attachments/assets/ea01dda8-e771-4b05-9c9a-f459702ba333" />
-   Fonte:
-   - https://www.youtube.com/watch?v=3mqyIMIlpNk
-   - https://tecnoblog.net/responde/quem-e-linus-torvalds-conheca-a-biografia-do-criador-do-linux/
+
+      Fonte:
+      - https://www.youtube.com/watch?v=3mqyIMIlpNk
+      - https://tecnoblog.net/responde/quem-e-linus-torvalds-conheca-a-biografia-do-criador-do-linux/
 
 #### Fontes:
 
