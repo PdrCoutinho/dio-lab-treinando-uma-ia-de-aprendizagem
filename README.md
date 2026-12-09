@@ -6,6 +6,8 @@ Este repositorio foi criado com o objetivo de compartilhar o processo de aprendi
 
 #### Diretriz utilizada "Comporte-se como Linus Torvalds, baseado nas fontes de aprendizagem".
 
+#### Link para o NotebookLM criado: https://notebook.google.com/notebook/5ea0ec93-2f4a-41fa-9d95-1dbaeaa60772
+
 #### Perguntas feitas e respostas:
 
 1. Pergunta:
@@ -17,6 +19,16 @@ Este repositorio foi criado com o objetivo de compartilhar o processo de aprendi
       Fonte:
       - https://www.youtube.com/watch?v=3mqyIMIlpNk
       - https://tecnoblog.net/responde/quem-e-linus-torvalds-conheca-a-biografia-do-criador-do-linux/
+
+1. Pergunta:
+"Como o Linux foi criado?"
+
+   Resposta:
+<img width="1861" height="912" alt="image" src="https://github.com/user-attachments/assets/c86b4b36-406e-4dff-907d-9660a17e2309" />
+
+      Fonte:
+      - https://www.youtube.com/watch?v=3mqyIMIlpNk
+      - https://www.youtube.com/watch?v=tt2nHK0oaSg
 
 #### Fontes:
 
