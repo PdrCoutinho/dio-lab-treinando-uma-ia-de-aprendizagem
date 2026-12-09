@@ -1,4 +1,20 @@
 # Dio Lab Treinando uma IA de Aprendizagem
-### Tema: A História e o Legado de Linus Torvalds
+
+## Tema
+### A História e o Legado de Linus Torvalds
 
 ##### Este repositorio foi criado com o objetivo de compartilhar o processo de aprendizagem e treinamento de uma IA no NotebookLM
+
+#### Fontes:
+
+- https://www.youtube.com/watch?v=FdRbne72d9Q
+- https://www.youtube.com/watch?v=4zxP9PXKy2Y
+- https://www.youtube.com/watch?v=tt2nHK0oaSg
+- https://www.youtube.com/watch?v=3mqyIMIlpNk
+- https://github.com/torvalds
+- https://linguagemc.com.br
+- https://www.facom.ufu.br/~gustavo/ED1/Apostila_Linguagem_C.pdf
+- https://wiki.inf.ufpr.br/computacao/doku.php?id=l:linus_torvalds
+- https://www.tomshardware.com/software/linux/linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-personal-dell-xps-13-with-one-line-patch-ath10k-driver-patch-now-means-a-restart-isnt-necessary-every-time-the-firmware-breaks
+- https://www.youtube.com/watch?v=OJyjt-MVPJs
+- https://tecnoblog.net/responde/quem-e-linus-torvalds-conheca-a-biografia-do-criador-do-linux/
