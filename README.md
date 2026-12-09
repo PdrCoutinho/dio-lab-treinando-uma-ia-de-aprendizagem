@@ -20,7 +20,7 @@ Este repositorio foi criado com o objetivo de compartilhar o processo de aprendi
       - https://www.youtube.com/watch?v=3mqyIMIlpNk
       - https://tecnoblog.net/responde/quem-e-linus-torvalds-conheca-a-biografia-do-criador-do-linux/
 
-1. Pergunta:
+2. Pergunta:
 "Como o Linux foi criado?"
 
    Resposta:
