@@ -30,6 +30,10 @@ Este repositorio foi criado com o objetivo de compartilhar o processo de aprendi
       - https://www.youtube.com/watch?v=3mqyIMIlpNk
       - https://www.youtube.com/watch?v=tt2nHK0oaSg
 
+#### Mapa mental:
+
+<img width="6763" height="7639" alt="NotebookLM Mind Map" src="https://github.com/user-attachments/assets/5aca2f45-8023-4270-b277-cdbce28cf97e" />
+
 #### Fontes:
 
 - https://www.youtube.com/watch?v=FdRbne72d9Q
